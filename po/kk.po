@@ -29,7 +29,7 @@ msgstr "Калькулятор қатесі: %s"
 
 #: panel-plugin/calculator.c:234
 msgid " Calc:"
-msgstr " Санау:"
+msgstr " Есептеу:"
 
 #: panel-plugin/calculator.c:400
 msgid "Calculator Plugin"
@@ -42,7 +42,7 @@ msgstr "_Жабу"
 #. Appearance
 #: panel-plugin/calculator.c:423
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: panel-plugin/calculator.c:433
 msgid "Width (in chars):"
@@ -51,7 +51,7 @@ msgstr "Ені (таңбамен):"
 #. History
 #: panel-plugin/calculator.c:446
 msgid "History"
-msgstr "Тарихы"
+msgstr "Тарих"
 
 #: panel-plugin/calculator.c:456
 msgid "Size:"
@@ -60,7 +60,7 @@ msgstr "Өлшемі:"
 #. Behavior
 #: panel-plugin/calculator.c:467
 msgid "Behavior"
-msgstr "Мінез-құлығы"
+msgstr "Жұмыс тәртібі"
 
 #: panel-plugin/calculator.c:473
 msgid "Do not move cursor after calculation"
@@ -72,16 +72,16 @@ msgstr "Xfce панеліне арналған калькулятор"
 
 #: panel-plugin/calculator.c:542
 msgid "Trigonometrics use degrees"
-msgstr "Тригонометрия градустарды қолданады"
+msgstr "Тригонометриялық функциялар градусты қолданады"
 
 #: panel-plugin/calculator.c:545
 msgid "Trigonometrics use radians"
-msgstr "Тригонометрия радиандарды қолданады"
+msgstr "Тригонометриялық функциялар радианды қолданады"
 
 #. Add checkbox to enable hexadecimal output
 #: panel-plugin/calculator.c:565
 msgid "Hexadecimal output"
-msgstr "Он алтылық шығыс"
+msgstr "Он алтылық пішімдегі шығыс"
 
 #: panel-plugin/calculator.desktop.in:5
 msgid "Calculator"
