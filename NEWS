@@ -1,3 +1,38 @@
+0.8.1 (2026-12-22)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- Use xfce_panel_gtk_show_about_dialog if available
+- I18n: Update po/LINGUAS list
+- build: Also bump xfce min required version
+- cppcheck: Fix doubleFree
+- gobject-linter: Fix use_g_ascii_functions
+- gobject-linter: Fix use_g_new
+- build: Bump min required versions
+- Fix error handling and memory leak
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- README.md: Add uninstall info
+- Remove also #include <config.h>
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- Translation Updates:
+  Albanian, Armenian (Armenia), Basque, Belarusian, Bulgarian, Catalan,
+  Chinese (China), Chinese (Taiwan), Croatian, Czech, Danish, Dutch,
+  Eastern Armenian, English (Australia), English (Canada), English
+  (United Kingdom), Estonian, Finnish, French, Galician, Georgian,
+  German, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian,
+  Interlingue, Italian, Japanese, Kazakh, Korean, Lao, Latin, Latvian,
+  Lithuanian, Malay, Norwegian Bokmål, Occitan (post 1500), Persian
+  (Iran), Polish, Portuguese, Portuguese (Brazil), Romanian, Russian,
+  Serbian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish,
+  Ukrainian, Uyghur, Vietnamese
+
 0.8.0 (2025-05-19)
 =====
 Meson has been added as a build system in this release, and the
